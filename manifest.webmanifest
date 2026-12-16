@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "FIT Calisthenics",
+  "short_name": "FIT Calisthenics",
+  "description": "תוכנית קליסטניקס אישית ומעקב התקדמות",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d0e12",
+  "theme_color": "#101115",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
